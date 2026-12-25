@@ -1,7 +1,7 @@
 /* 
 ========================================================================
-   AI Tools for Teachers Webinar Registration System - Form Stylesheet
-   Author: Senior Full Stack Developer & UI/UX Specialist
+   WeJAG Tech Webinar Registration System - Form Stylesheet
+   Theme: Modern AI & Developer Tech Aesthetic
 ========================================================================
 */
 
@@ -302,13 +302,14 @@ select.input-control {
 }
 
 .qr-code-wrapper {
-    background: #fff;
+    background: #ffffff;
     padding: 16px;
-    border-radius: var(--radius-sm);
-    width: 210px;
-    height: 210px;
-    margin: 0 auto;
-    box-shadow: var(--shadow-sm);
+    border-radius: var(--radius-md);
+    border: 2px solid rgba(99, 102, 241, 0.25);
+    width: 224px;
+    height: 224px;
+    margin: 20px auto;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
     display: flex;
     justify-content: center;
     align-items: center;

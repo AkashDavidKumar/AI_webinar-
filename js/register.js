@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Google Apps Script Web App URL ---
     // IMPORTANT: Paste your deployed Google Apps Script Web App URL here!
     // If left empty, it will gracefully run in Mock Mode for testing.
-    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxUnEqv465IpzCKalyVa7y14xLgeVqX_tlA1LcWJtAYbcgKGLvudBaA9fVJF0ehbeuXow/exec"; 
+    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbx3SEvi2mpg_oxlsg1AyleTMoYb8DYDthnB3uRVVH0YOZiq9B_G3u5kuO1xyTS0WTCFMw/exec"; 
 
     // --- DOM Elements ---
     const form = document.getElementById('registration-form');
@@ -530,10 +530,10 @@ document.addEventListener('DOMContentLoaded', () => {
         upiOptionButtons.forEach(btn => {
             btn.addEventListener('click', () => {
                 const app = btn.getAttribute('data-app');
-                const price = 49;
-                const payeeVpa = "tonybaskar83@okaxis";
-                const payeeName = encodeURIComponent("Tony Baskar Y");
-                const txnNote = encodeURIComponent("CV Webinar Registration");
+                const price = 50;
+                const payeeVpa = "justink2627@okicici";
+                const payeeName = encodeURIComponent("WeJAG Tech");
+                const txnNote = encodeURIComponent("WeJAG Tech Full Stack Webinar");
                 
                 let upiUrl = `upi://pay?pa=${payeeVpa}&pn=${payeeName}&am=${price}&cu=INR&tn=${txnNote}`;
                 

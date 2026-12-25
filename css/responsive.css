@@ -1,7 +1,7 @@
 /* 
 ========================================================================
-   AI Tools for Teachers Webinar Registration System - Responsive Layouts
-   Author: Senior Full Stack Developer & UI/UX Specialist
+   WeJAG Tech Webinar System - Responsive Layouts
+   Theme: Modern AI & Developer Tech Aesthetic
 ========================================================================
 */
 
@@ -214,12 +214,17 @@
     
     /* Responsive Header Nav-bar fix for narrow viewports */
     .logo {
-        font-size: 1.15rem;
+        font-size: 1.05rem;
         white-space: nowrap;
+        gap: 8px;
+    }
+
+    .logo img {
+        height: 32px !important;
     }
     
     .logo span {
-        display: none; /* Hide the word 'Academy' on mobile screens to save horizontal space */
+        display: inline; /* Keep WeJAG Tech full brand visible on mobile */
     }
     
     header .btn-secondary {

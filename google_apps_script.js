@@ -1,14 +1,14 @@
 /**
  * ========================================================================
- * Google Apps Script Backend - Computer Vision Webinar Integration
- * Organization: TAITS TECH
+ * Google Apps Script Backend - AI-Powered Full Stack Web Development Webinar
+ * Organization: WeJAG Tech
  * Purpose: Expose an API to capture registration data & upload screens to Drive
  * ========================================================================
  */
 
 // Global configuration details
-const GOOGLE_SHEET_NAME = "Sheet1";
-const DRIVE_FOLDER_NAME = "Webinar Payments Screenshot";
+const GOOGLE_SHEET_NAME = "WeJAG_FullStack_Registrations";
+const DRIVE_FOLDER_NAME = "WeJAG_FullStack_Webinar_Screenshots";
 
 /**
  * Handle incoming HTTP POST requests from the front-end fetch API.
@@ -20,9 +20,12 @@ function doPost(e) {
     // Parse the incoming JSON string payload
     const data = JSON.parse(e.postData.contents);
     
-    // Open the Active Spreadsheet and get the Sheet
-    const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(GOOGLE_SHEET_NAME) || 
-                  SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
+    // Open the Active Spreadsheet and get or create the dedicated new Sheet tab
+    const ss = SpreadsheetApp.getActiveSpreadsheet();
+    let sheet = ss.getSheetByName(GOOGLE_SHEET_NAME);
+    if (!sheet) {
+      sheet = ss.insertSheet(GOOGLE_SHEET_NAME);
+    }
                   
     // Ensure sheet headers exist if the sheet is completely empty
     if (sheet.getLastRow() === 0) {

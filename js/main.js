@@ -71,9 +71,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const themeToggleBtn = document.getElementById('theme-toggle-btn');
     const themeIcon = themeToggleBtn ? themeToggleBtn.querySelector('i') : null;
     
-    // Check saved theme or system preference
-    const currentTheme = localStorage.getItem('theme') || 
-                         (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    // Check saved theme (defaults to Dark Mode as signature look)
+    const currentTheme = localStorage.getItem('theme') || 'dark';
 
     // Apply initial theme state
     if (currentTheme === 'dark') {
@@ -419,7 +418,7 @@ document.addEventListener('DOMContentLoaded', () => {
         
         // 2. Spawning glowing neon particle explosions
         const particleCount = 12;
-        const colors = ['#1d4ed8', '#fbbf24', '#15803d', '#38bdf8', '#ff3366'];
+        const colors = ['#6366f1', '#3b82f6', '#06b6d4', '#10b981', '#a855f7'];
         
         for (let i = 0; i < particleCount; i++) {
             const p = document.createElement('div');

@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Webinar Registration | Computer Vision For Beginners</title>
+    <title>Webinar Registration | WeJAG Tech — AI-Powered Full Stack Web Development</title>
     
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Secure your seat for the TAITS TECH Computer Vision for Beginners Webinar. Easy multi-step registration and secure UPI payment setup.">
-    <meta name="keywords" content="webinar registration, computer vision webinar, taits tech">
-    <meta name="author" content="TAITS TECH">
+    <meta name="description" content="Secure your seat for the WeJAG Tech AI-Powered Full Stack Web Development Live Webinar (120 Mins). Easy multi-step registration and UPI payment.">
+    <meta name="keywords" content="webinar registration, full stack web development, AI coding, WeJAG Tech">
+    <meta name="author" content="WeJAG Tech">
 
     <!-- Fonts & Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -18,11 +18,10 @@
     <link rel="stylesheet" href="css/register.css">
     <link rel="stylesheet" href="css/responsive.css">
 
-    <!-- Dynamic Theme Initializer script (prevents theme flashing) -->
+    <!-- Dynamic Theme Initializer script (defaults to Dark Mode, prevents theme flashing) -->
     <script>
         (function() {
-            const savedTheme = localStorage.getItem('theme') || 
-                               (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+            const savedTheme = localStorage.getItem('theme') || 'dark';
             if (savedTheme === 'dark') {
                 document.documentElement.setAttribute('data-theme', 'dark');
             }
@@ -33,9 +32,10 @@
 
     <!-- PRE-LOADER SCREEN -->
     <div id="loader-screen" class="loader-screen">
+        <img src="images/logo.jpeg" alt="WeJAG Tech Logo" style="height: 52px; width: auto; border-radius: 10px; background: #fff; padding: 4px; box-shadow: var(--shadow-md);">
         <div class="loader-spinner"></div>
-        <h4 style="font-weight: 600; color: var(--primary);">Secure Checkout Portal</h4>
-        <p style="font-size: 0.85rem; color: var(--text-muted);">Initializing Multi-Step Form...</p>
+        <h4 style="font-weight: 700; color: var(--primary);">WeJAG Tech Checkout</h4>
+        <p style="font-size: 0.85rem; color: var(--text-muted);">Initializing Registration Portal...</p>
     </div>
 
     <!-- SCROLL PROGRESS BAR -->
@@ -46,14 +46,14 @@
     <!-- HEADER & NAVIGATION -->
     <header>
         <div class="container nav-container">
-            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px;">
-                <img src="images/logo.jpeg" alt="TAITS TECH Logo" style="height: 40px; border-radius: 4px;">
-                TAITS <span>TECH</span>
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpeg" alt="WeJAG Tech Logo">
+                WeJAG <span>Tech</span>
             </a>
             
             <div class="nav-actions">
                 <button id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Toggle Theme">
-                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
                 </button>
                 <a href="index.html" class="btn btn-secondary"><i class="fas fa-arrow-left"></i> <span>Landing Page</span></a>
             </div>
@@ -64,6 +64,17 @@
     <section class="register-section">
         <div class="container">
             <div class="form-wrapper">
+
+                <!-- Webinar Context Summary Banner -->
+                <div class="glass-card" style="padding: 20px 24px; margin-bottom: 32px; text-align: center;">
+                    <span class="badge" style="margin-bottom: 8px;"><i class="fas fa-bolt"></i> WeJAG Tech Live Webinar</span>
+                    <h1 style="font-size: 1.45rem; font-weight: 800; color: var(--text-main); margin-bottom: 6px;">AI-Powered Full Stack Web Development</h1>
+                    <p style="font-size: 0.88rem; color: var(--text-muted);">
+                        <i class="far fa-clock" style="color: var(--accent);"></i> 2 Hours (120 Mins) &nbsp;|&nbsp;
+                        <i class="fas fa-video" style="color: var(--accent);"></i> Live Online (Google Meet) &nbsp;|&nbsp;
+                        <i class="fas fa-tags" style="color: var(--success);"></i> Fee: <strong class="dynamic-price-text" style="color: var(--success);">₹50</strong>
+                    </p>
+                </div>
                 
                 <!-- Registration Progress Nodes -->
                 <div class="progress-container">
@@ -124,18 +135,18 @@
                             </div>
                         </div>
 
-                        <!-- College / School Name -->
+                        <!-- College / School / Institution Name -->
                         <div class="form-group">
-                            <label for="college-school-name">College / School / Institution Name <span>*</span></label>
-                            <input type="text" id="college-school-name" name="college-school-name" class="input-control" placeholder="Enter school or college name" required>
-                            <span class="error-msg">Institution name is required.</span>
+                            <label for="college-school-name">College / School / Institution / Organization <span>*</span></label>
+                            <input type="text" id="college-school-name" name="college-school-name" class="input-control" placeholder="Enter your college, school, or organization" required>
+                            <span class="error-msg">Institution/Organization name is required.</span>
                         </div>
 
                         <!-- District & State half-width fields -->
                         <div class="form-group half-width">
                             <div>
-                                <label for="district">District <span>*</span></label>
-                                <input type="text" id="district" name="district" class="input-control" placeholder="Enter your district" required>
+                                <label for="district">District / City <span>*</span></label>
+                                <input type="text" id="district" name="district" class="input-control" placeholder="Enter your district or city" required>
                                 <span class="error-msg">District is required.</span>
                             </div>
                             <div>
@@ -176,19 +187,17 @@
                             </div>
                         </div>
 
-
-
-                        <!-- Additional Question: AI Experience -->
+                        <!-- Additional Question: Coding / AI Experience -->
                         <div class="form-group">
-                            <label for="ai-experience">How familiar are you with AI? <span>*</span></label>
+                            <label for="ai-experience">How familiar are you with Coding &amp; AI Tools? <span>*</span></label>
                             <select id="ai-experience" name="ai-experience" class="input-control" required>
-                                <option value="" disabled selected>Select AI Level</option>
+                                <option value="" disabled selected>Select Experience Level</option>
                                 <option value="Beginner">Beginner</option>
                                 <option value="Intermediate">Intermediate</option>
                                 <option value="Advanced">Advanced</option>
                                 <option value="Never Used Before">Never Used Before</option>
                             </select>
-                            <span class="error-msg">AI Experience level is required.</span>
+                            <span class="error-msg">Experience level is required.</span>
                         </div>
                     </div>
 
@@ -199,18 +208,18 @@
                         <h3 class="step-title"><i class="fas fa-wallet" style="color:var(--primary); margin-right:8px;"></i> Step 2: Registration Payment</h3>
                         
                         <div class="payment-info-box">
-                            <span class="badge">Fixed Registration Fee</span>
-                            <div class="payment-fee"><span class="dynamic-price-text">₹49</span></div>
-                            <p style="font-size:0.9rem; color:var(--text-muted);">Please scan the QR code or copy the UPI ID below to complete your payment.</p>
+                            <span class="badge">Registration Fee</span>
+                            <div class="payment-fee"><span class="dynamic-price-text">₹50</span></div>
+                            <p style="font-size:0.9rem; color:var(--text-muted);">Scan the QR code below or copy the UPI ID to complete your registration payment.</p>
                             
-                            <!-- Visual premium UPI QR Code template placeholder image -->
-                            <div class="qr-code-wrapper" style="max-width: 210px; margin: 20px auto;">
-                                <img class="qr-image" src="images/Payment_QR_Cropped-49rs.jpeg" alt="UPI QR Code Payment Template">
+                            <!-- Framed UPI QR Code (crisp white container for effortless scanning in Dark/Light mode) -->
+                            <div class="qr-code-wrapper">
+                                <img class="qr-image" src="images/Qr.jpeg" alt="WeJAG Tech UPI Payment QR Code">
                             </div>
                             
-                            <div class="upi-id-box" style="margin-top: 15px;">
+                            <div class="upi-id-box">
                                 <span>UPI ID:</span>
-                                <span class="upi-id">tonybaskar83@okaxis</span>
+                                <span class="upi-id">justink2627@okicici</span>
                                 <button id="copy-upi-btn" class="copy-upi-btn" title="Copy UPI ID" aria-label="Copy UPI ID">
                                     <i class="fas fa-copy"></i>
                                 </button>
@@ -219,9 +228,9 @@
 
                         <!-- Action steps instructions -->
                         <ol class="instructions-list">
-                            <li>Scan the QR Code above or enter/copy the UPI ID: <strong>tonybaskar83@okaxis</strong>.</li>
-                            <li>Complete the payment of <strong><span class="dynamic-price-text">₹49</span></strong> precisely.</li>
-                            <li>Upload the payment screenshot below (optional).</li>
+                            <li>Scan the QR Code above with any UPI app (GPay, PhonePe, Paytm) or copy the UPI ID: <strong>justink2627@okicici</strong>.</li>
+                            <li>Complete the payment of <strong><span class="dynamic-price-text">₹50</span></strong>.</li>
+                            <li>Upload the payment screenshot below (optional, helps speed up verification).</li>
                         </ol>
 
                         <!-- Screenshot upload -->
@@ -270,11 +279,11 @@
                         </div>
 
                         <!-- WhatsApp Group Invite Banner -->
-                        <div class="whatsapp-channel-card" style="background: rgba(37, 211, 102, 0.08); border: 1px dashed #25d366; border-radius: var(--radius-sm); padding: 20px; text-align: center; margin-bottom: 24px; margin-top: 10px;">
+                        <div class="whatsapp-channel-card" style="background: rgba(16, 185, 129, 0.08); border: 1px dashed #10b981; border-radius: var(--radius-sm); padding: 20px; text-align: center; margin-bottom: 24px; margin-top: 10px;">
                             <i class="fab fa-whatsapp" style="font-size: 2.2rem; color: #25d366; margin-bottom: 10px;"></i>
-                            <h4 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main);">Join TAITS TECH WhatsApp Group</h4>
-                            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 15px;">Get instant webinar announcements, payment verification status updates, and computer vision handouts directly on WhatsApp!</p>
-                            <a href="https://chat.whatsapp.com/DXyI1YDfKPnHWKimbrGRrf" target="_blank" class="btn" style="background-color: #25d366; color: #ffffff; padding: 10px 20px; font-size: 0.85rem; display: inline-flex; align-items: center; gap: 8px; border-radius: var(--radius-sm); font-weight: 600; box-shadow: 0 4px 12px rgba(37, 211, 102, 0.2); transition: all 0.3s ease;">
+                            <h4 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main);">Join WeJAG Tech WhatsApp Group</h4>
+                            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 15px;">Get the Google Meet joining link, starter source code, prompt templates, and live session updates directly on WhatsApp!</p>
+                            <a href="https://chat.whatsapp.com/E1KmCM5jFBqIpKPoXIDudK" target="_blank" class="btn" style="background-color: #25d366; color: #ffffff; padding: 10px 20px; font-size: 0.85rem; display: inline-flex; align-items: center; gap: 8px; border-radius: var(--radius-full); font-weight: 600; box-shadow: 0 4px 12px rgba(37, 211, 102, 0.25);">
                                 <i class="fab fa-whatsapp"></i> Join WhatsApp Group
                             </a>
                         </div>
@@ -304,14 +313,14 @@
                                     <span>Friend</span>
                                 </label>
                                 <label class="referral-card" for="ref-teacher">
-                                    <input type="radio" id="ref-teacher" name="referral-source" value="Teacher">
+                                    <input type="radio" id="ref-teacher" name="referral-source" value="Mentor / Faculty">
                                     <div class="referral-dot"></div>
-                                    <span>Teacher</span>
+                                    <span>Mentor / Faculty</span>
                                 </label>
                                 <label class="referral-card" for="ref-college">
-                                    <input type="radio" id="ref-college" name="referral-source" value="College Group">
+                                    <input type="radio" id="ref-college" name="referral-source" value="Student Community">
                                     <div class="referral-dot"></div>
-                                    <span>College Group</span>
+                                    <span>Student Community</span>
                                 </label>
                                 <label class="referral-card" for="ref-other">
                                     <input type="radio" id="ref-other" name="referral-source" value="Other">
@@ -324,7 +333,7 @@
 
                         <!-- Updates switch Yes/No -->
                         <div class="form-group" style="margin-top: 20px;">
-                            <label>Would you like updates about future TAITS TECH workshops? <span>*</span></label>
+                            <label>Would you like updates about future WeJAG Tech workshops? <span>*</span></label>
                             <div class="radio-group-grid" style="grid-template-columns: repeat(2, 1fr); margin-top: 10px;">
                                 <label class="radio-card" for="updates-yes">
                                     <input type="radio" id="updates-yes" name="receive-updates" value="Yes" checked required>
@@ -358,7 +367,7 @@
     <!-- FOOTER -->
     <footer>
         <div class="container text-center">
-            <p>&copy; 2026 TAITS TECH. All Rights Reserved. | <a href="index.html" class="footer-legal-link" style="text-decoration: underline;">Landing Page</a></p>
+            <p>&copy; 2026 WeJAG Tech. All Rights Reserved. | <a href="index.html" class="footer-legal-link" style="text-decoration: underline;">Landing Page</a></p>
         </div>
     </footer>
 
